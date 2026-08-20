@@ -54,7 +54,7 @@
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/YOUR_USERNAME/lost-and-found-ai.git
+git clone https://github.com/jaswanth07108/lost-and-found-ai.git
 
 # 2. Navigate into directory
 cd lost-and-found-ai
